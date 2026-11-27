@@ -4,3 +4,6 @@
 [submodule "fisica_experimental_b"]
 	path = fisica_experimental_b
 	url = git@github.com:morazotti/fisica_experimental_b.git
+[submodule "workshop-quanta-202611"]
+	path = workshop-quanta-202611
+	url = git@github.com:morazotti/workshop-quanta-202611.git
