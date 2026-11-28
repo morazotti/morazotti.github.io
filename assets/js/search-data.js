@@ -44,6 +44,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
+        },{id: "nav-apresentações",
+          title: "apresentações",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/apresentacoes/";
+          },
         },{id: "nav-people",
           title: "people",
           description: "members of the lab or group",
